@@ -5,7 +5,8 @@ Eine mögliche Erweiterung wäre die dynamische Anpassung der Charakteristik, ba
 
 # Gestenbasierte Interaktion
 Ein weiteres Potenzial liegt in der Erweiterung um Gestenerkennung. Während eine Gesichtserkennung bereits implementiert ist, könnte die Möglichkeit, durch Handbewegungen oder andere Gesten zu interagieren, das Erlebnis noch immersiver gestalten. So könnte beispielsweise eine bestimmte Geste das Bild schneller wiederherstellen. 
-Digitaler Staub als interaktive Schicht
+
+# Digitaler Staub als interaktive Schicht
 Ein zusätzlich angedachtes Feature ist die Implementierung von digitalem Staub, der sich im Laufe der Zeit auf das Bild legt. Dieser Staub könnte durch eine Wischbewegung auf dem Bildschirm entfernt werden, wodurch eine direkte und physisch Interaktion mit dem Bild möglich wird. 
 
 # Mobile App-Anbindung zur Steuerung
