@@ -67,5 +67,21 @@ Jede Interaktion mit dem Bild hat eine festgelegte Wertigkeit, die sich aus der 
 ## Kombination von Interaktionen
 Interaktionen können miteinander kombiniert werden, ohne dass sie sich gegenseitig überschreiben. Wenn beispielsweise Interaktion A einen positiven Effekt hat und durch Interaktion B ergänzt wird, bleibt der Effekt von A bestehen und wird durch B verstärkt. Das System sorgt dafür, dass Effekte nicht verloren gehen, sondern sich durch verschiedene Interaktionen miteinander aufbauen.
 
-## 
+## Charakteristika des Systems
+Das System kann durch die flexible Gestaltung verschiedene “Charaktere” annehmen, die das Verhalten des Bildes und dessen Interaktion beeinflussen. Ein zögerlicher Charakter könnte bedeuten, dass das Bild sehr langsam auf Interaktionen reagiert und einen geringen Effekt für die Wiederherstellung des Bild-Zustands bietet. Dieser langsame Wiederherstellungsprozess könnte eine metaphorische Darstellung von emotionaler Zurückhaltung oder “Depression” sein. 
+
+Im Gegensatz dazu könnte ein übermäßig fröhlicher Charakter dazu führen, dass das Bild sehr schnell reagiert, die Interaktionen verstärkt und das Bild schnell wiederhergestellt wird - eine Darstellung von Optimismus oder "Über Freude".
+
+Der “normale” Charakter entspricht dem Standardverhalten des Systems, das eine ausgewogene Reaktion auf Interaktionen zeigt.
+
+Diese verschiedenen “Charaktere” ermöglichen es dem System, unterschiedliche emotionale Tonalitäten anzunehmen, was die Interaktion für den Nutzer noch spannender und vielfältiger gestaltet.
+
+# User Experience Pyramide
+Die User Experience Pyramide, die an die Maslowsche Bedürfnishierarchie angelehnt ist, beschreibt die verschiedene Ebenen der Nutzererfahrung. Jeder höhere Stufe setzt voraus, dass die darunterliegenden Stufen erfüllt sind. Das System erreicht mehrere dieser Ebenen, jedoch gibt es auch Optimierungpotenzial, insbesondere in den Bereichn Accessibility und Usability. 
+
+Eine grundlegende Zugänglichkeit ist gegeben, allerding fehlen barrierefreie Funktionen, um das System vollständig nutzen zu können. Im Bezug auf die Utility bietet das System einen klaren Mehrwert, da die interaktive Mechanik sinnvoll gestaltet ist und einen direkten Einfluss auf die Bilderveränderung ermöglicht. Die Usability ist weitgehend gegeben, jedoch könnte die mehrstufige Wiederherstellung des Bildes anfangs schwer verständlich sein. Eine bessere visuelle Rückmeldung könnte hier für eine intuitivere Bedienung sorgen. 
+
+Besonders stark im Vordergrund steht die emotionale Wirkung: Die Veränderung des Bildes durch die Interaktion erzeugt einen spürbare emotionale Erfahrung. Joy of Use ist durch die spielerische Mechaniken gegeben, wird aber nicht weiter erfüllt, da es auch nicht im Fokus des Systems steht.
+
+
 
