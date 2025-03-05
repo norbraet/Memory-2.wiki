@@ -1,0 +1,1 @@
+Dies ist die Konzeptdokumentation, die im Rahmen des Studiums erstellt wurde für das Modul "Mensch-Computer Interaktion" an der Hochschule RheinMain.
